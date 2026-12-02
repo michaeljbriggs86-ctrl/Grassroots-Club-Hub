@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "provider": "Selkent",
-  "last_updated": "2026-12-01T08:03:49.097189+00:00",
-  "cup_results_last_updated": "2026-12-01T08:03:49.097189+00:00",
-  "cup_results_last_attempted": "2026-12-01T08:03:49.097189+00:00",
+  "last_updated": "2026-12-02T09:42:47.584527+00:00",
+  "cup_results_last_updated": "2026-12-02T09:42:47.584527+00:00",
+  "cup_results_last_attempted": "2026-12-02T09:42:47.584527+00:00",
   "cup_results_status": "verified_current",
   "fixture_agegroup_discovery_source": "selkent_divisions_all",
   "coverage": {
@@ -29701,16 +29701,6 @@
         {
           "date": "2026-12-06",
           "division_name": "Senior Division One",
-          "home": "Dulwich Village Orange",
-          "away": "Docklands",
-          "provider_team_ids": [
-            "1042",
-            "373"
-          ]
-        },
-        {
-          "date": "2026-12-06",
-          "division_name": "Senior Division One",
           "home": "Dulwich Village White",
           "away": "Eversley Rangers White",
           "provider_team_ids": [
@@ -29790,6 +29780,16 @@
         },
         {
           "date": "2026-12-13",
+          "division_name": "Senior Division One",
+          "home": "Parkwood Rangers PFA",
+          "away": "FC Elmstead",
+          "provider_team_ids": [
+            "155",
+            "123"
+          ]
+        },
+        {
+          "date": "2026-12-13",
           "division_name": "Senior Division Two",
           "home": "EWD Eagles Youth",
           "away": "Bridon Ropes",
@@ -29841,16 +29841,6 @@
         {
           "date": "2026-12-13",
           "division_name": "Senior Selkent Cup - Round 2",
-          "home": "Parkwood Rangers PFA",
-          "away": "Dulwich Village Orange",
-          "provider_team_ids": [
-            "155",
-            "1042"
-          ]
-        },
-        {
-          "date": "2026-12-13",
-          "division_name": "Senior Selkent Cup - Round 2",
           "home": "Sutton Athletic",
           "away": "Docklands",
           "provider_team_ids": [
@@ -29886,7 +29876,7 @@
       "standings": [
         {
           "division_name": "Senior Division One",
-          "updated_at_text": "29/11/26 14:18:19",
+          "updated_at_text": "01/12/26 09:06:05",
           "source_order_authoritative_for_ties": false,
           "source_disclaimer": "Note: Table does not yet take account of rules for determining winner if teams on equal points",
           "rows": [
@@ -29895,42 +29885,29 @@
               "provider_team_id": 123,
               "provider_division_id": 4295,
               "team_name": "FC Elmstead",
-              "played": 7,
-              "won": 6,
+              "played": 6,
+              "won": 5,
               "drawn": 1,
               "lost": 0,
-              "gf": 33,
-              "ga": 5,
-              "points": 13
+              "gf": 21,
+              "ga": 4,
+              "points": 11
             },
             {
               "row_order": 2,
               "provider_team_id": 645,
               "provider_division_id": 4295,
               "team_name": "Hillyfielders Hawks",
-              "played": 6,
-              "won": 4,
+              "played": 5,
+              "won": 3,
               "drawn": 2,
               "lost": 0,
-              "gf": 30,
-              "ga": 9,
-              "points": 10
-            },
-            {
-              "row_order": 3,
-              "provider_team_id": 373,
-              "provider_division_id": 4295,
-              "team_name": "Docklands",
-              "played": 7,
-              "won": 4,
-              "drawn": 0,
-              "lost": 3,
-              "gf": 16,
-              "ga": 16,
+              "gf": 22,
+              "ga": 8,
               "points": 8
             },
             {
-              "row_order": 4,
+              "row_order": 3,
               "provider_team_id": 1043,
               "provider_division_id": 4295,
               "team_name": "Dulwich Village White",
@@ -29943,20 +29920,20 @@
               "points": 7
             },
             {
-              "row_order": 5,
-              "provider_team_id": 899,
+              "row_order": 4,
+              "provider_team_id": 373,
               "provider_division_id": 4295,
-              "team_name": "Eversley Rangers White",
-              "played": 7,
+              "team_name": "Docklands",
+              "played": 6,
               "won": 3,
               "drawn": 0,
-              "lost": 4,
-              "gf": 11,
-              "ga": 15,
+              "lost": 3,
+              "gf": 9,
+              "ga": 13,
               "points": 6
             },
             {
-              "row_order": 6,
+              "row_order": 5,
               "provider_team_id": 2120,
               "provider_division_id": 4295,
               "team_name": "Crayford Arrows",
@@ -29969,40 +29946,40 @@
               "points": 5
             },
             {
+              "row_order": 6,
+              "provider_team_id": 899,
+              "provider_division_id": 4295,
+              "team_name": "Eversley Rangers White",
+              "played": 6,
+              "won": 2,
+              "drawn": 0,
+              "lost": 4,
+              "gf": 10,
+              "ga": 15,
+              "points": 4
+            },
+            {
               "row_order": 7,
               "provider_team_id": 155,
               "provider_division_id": 4295,
               "team_name": "Parkwood Rangers PFA",
-              "played": 5,
-              "won": 2,
+              "played": 4,
+              "won": 1,
               "drawn": 1,
               "lost": 2,
-              "gf": 13,
-              "ga": 13,
-              "points": 5
+              "gf": 11,
+              "ga": 12,
+              "points": 3
             },
             {
               "row_order": 8,
-              "provider_team_id": 1042,
-              "provider_division_id": 4295,
-              "team_name": "Dulwich Village Orange",
-              "played": 6,
-              "won": 1,
-              "drawn": 0,
-              "lost": 5,
-              "gf": 6,
-              "ga": 30,
-              "points": 2
-            },
-            {
-              "row_order": 9,
               "provider_team_id": 693,
               "provider_division_id": 4295,
               "team_name": "Sutton Athletic",
-              "played": 5,
+              "played": 4,
               "won": 1,
               "drawn": 0,
-              "lost": 4,
+              "lost": 3,
               "gf": 10,
               "ga": 18,
               "points": 2
@@ -30194,7 +30171,7 @@
         },
         {
           "date": "2026-11-08",
-          "home": "Dulwich Village Orange",
+          "home": "Dulwich Village Orange (withdrawn)",
           "away": "Hillyfielders Hawks",
           "homeGoals": 1,
           "awayGoals": 8,
@@ -30231,7 +30208,7 @@
         {
           "date": "2026-11-01",
           "home": "FC Elmstead",
-          "away": "Dulwich Village Orange",
+          "away": "Dulwich Village Orange (withdrawn)",
           "homeGoals": 12,
           "awayGoals": 1,
           "provider_division_id": 4295,
@@ -30267,7 +30244,7 @@
         {
           "date": "2026-10-18",
           "home": "Docklands",
-          "away": "Dulwich Village Orange",
+          "away": "Dulwich Village Orange (withdrawn)",
           "homeGoals": 7,
           "awayGoals": 3,
           "provider_division_id": 4295,
@@ -30338,7 +30315,7 @@
         },
         {
           "date": "2026-10-04",
-          "home": "Dulwich Village Orange",
+          "home": "Dulwich Village Orange (withdrawn)",
           "away": "Eversley Rangers White",
           "homeGoals": 0,
           "awayGoals": 1,
@@ -30384,7 +30361,7 @@
         {
           "date": "2026-09-27",
           "home": "Parkwood Rangers PFA",
-          "away": "Dulwich Village Orange",
+          "away": "Dulwich Village Orange (withdrawn)",
           "homeGoals": 2,
           "awayGoals": 1,
           "provider_division_id": 4295,
@@ -30935,16 +30912,6 @@
         {
           "date": "2026-12-05",
           "division_name": "U8X Selkent Cup Two - Round 2",
-          "home": "AFC Green Court Knights",
-          "away": "Dartford FC White",
-          "provider_team_ids": [
-            "2098",
-            "354"
-          ]
-        },
-        {
-          "date": "2026-12-05",
-          "division_name": "U8X Selkent Cup Two - Round 2",
           "home": "AFC Unity",
           "away": "Foots Cray Lions White",
           "provider_team_ids": [
@@ -31156,10 +31123,10 @@
           "date": "2026-12-05",
           "division_name": "U8X Selkent Cup Two - Round 2",
           "home": "Parkwood Rangers Mavericks",
-          "away": "AFC Green Court Knights",
+          "away": "Dartford FC White",
           "provider_team_ids": [
             "1050",
-            "2098"
+            "354"
           ]
         },
         {
