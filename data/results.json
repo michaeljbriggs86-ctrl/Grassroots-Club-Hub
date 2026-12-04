@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "provider": "Selkent",
-  "last_updated": "2026-12-03T14:04:43.613595+00:00",
-  "cup_results_last_updated": "2026-12-03T14:04:43.613595+00:00",
-  "cup_results_last_attempted": "2026-12-03T14:04:43.613595+00:00",
+  "last_updated": "2026-12-04T09:23:38.817648+00:00",
+  "cup_results_last_updated": "2026-12-04T09:23:38.817648+00:00",
+  "cup_results_last_attempted": "2026-12-04T09:23:38.817648+00:00",
   "cup_results_status": "verified_current",
   "fixture_agegroup_discovery_source": "selkent_divisions_all",
   "coverage": {
@@ -6078,16 +6078,6 @@
         {
           "date": "2026-12-13",
           "division_name": "U12 Friendly",
-          "home": "Cray Wanderers Panthers",
-          "away": "Ebbsfleet United Black",
-          "provider_team_ids": [
-            "610",
-            "666"
-          ]
-        },
-        {
-          "date": "2026-12-13",
-          "division_name": "U12 Friendly",
           "home": "Foots Cray Lions Yellow",
           "away": "Athenlay FC",
           "provider_team_ids": [
@@ -6292,6 +6282,16 @@
           "provider_team_ids": [
             "487",
             "811"
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "division_name": "Under 12A Navy",
+          "home": "Hayden Youth Lions",
+          "away": "Cray Wanderers Panthers",
+          "provider_team_ids": [
+            "1057",
+            "610"
           ]
         },
         {
@@ -19734,6 +19734,16 @@
         {
           "date": "2026-12-13",
           "division_name": "Under 13B",
+          "home": "Dulwich Hamlet JFC Navy",
+          "away": "Chislehurst Wanderers Lions",
+          "provider_team_ids": [
+            "522",
+            "416"
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "division_name": "Under 13B",
           "home": "On Target F.C.",
           "away": "Fisher Youth Sharks",
           "provider_team_ids": [
@@ -24219,20 +24229,30 @@
           "date": "2026-12-13",
           "division_name": "Under 15A",
           "home": "Dartford FC White",
-          "away": "Fleetdown United",
+          "away": "Omarie Youth Red",
           "provider_team_ids": [
             "2077",
-            "1004"
+            "1049"
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "division_name": "Under 15A",
+          "home": "Dulwich Village Orange",
+          "away": "Hillyfielders Falcons",
+          "provider_team_ids": [
+            "271",
+            "641"
           ]
         },
         {
           "date": "2026-12-13",
           "division_name": "Under 15A",
           "home": "Dulwich Village White",
-          "away": "Hillyfielders Falcons",
+          "away": "Fleetdown United",
           "provider_team_ids": [
             "272",
-            "641"
+            "1004"
           ]
         },
         {
@@ -24499,20 +24519,20 @@
           "date": "2026-12-20",
           "division_name": "Under 15A",
           "home": "Fleetdown United",
-          "away": "SE Dons Football Club Tigers",
+          "away": "Teviot Rangers WHITE",
           "provider_team_ids": [
             "1004",
-            "618"
+            "742"
           ]
         },
         {
           "date": "2026-12-20",
           "division_name": "Under 15A",
-          "home": "Teviot Rangers WHITE",
-          "away": "Omarie Youth Red",
+          "home": "Hillyfielders Falcons",
+          "away": "SE Dons Football Club Tigers",
           "provider_team_ids": [
-            "742",
-            "1049"
+            "641",
+            "618"
           ]
         },
         {
@@ -31652,12 +31672,25 @@
         },
         {
           "division_name": "Under 17 Division Three",
-          "updated_at_text": "29/11/26 16:41:59",
+          "updated_at_text": "04/12/26 09:22:10",
           "source_order_authoritative_for_ties": false,
           "source_disclaimer": "Note: Table does not yet take account of rules for determining winner if teams on equal points",
           "rows": [
             {
               "row_order": 1,
+              "provider_team_id": 983,
+              "provider_division_id": 4293,
+              "team_name": "Welling United Silver",
+              "played": 8,
+              "won": 6,
+              "drawn": 2,
+              "lost": 0,
+              "gf": 45,
+              "ga": 13,
+              "points": 14
+            },
+            {
+              "row_order": 2,
               "provider_team_id": 369,
               "provider_division_id": 4293,
               "team_name": "Junior Reds Titans",
@@ -31670,7 +31703,7 @@
               "points": 13
             },
             {
-              "row_order": 2,
+              "row_order": 3,
               "provider_team_id": 630,
               "provider_division_id": 4293,
               "team_name": "Hayden Youth Hawks",
@@ -31680,19 +31713,6 @@
               "lost": 1,
               "gf": 33,
               "ga": 11,
-              "points": 12
-            },
-            {
-              "row_order": 3,
-              "provider_team_id": 983,
-              "provider_division_id": 4293,
-              "team_name": "Welling United Silver",
-              "played": 7,
-              "won": 5,
-              "drawn": 2,
-              "lost": 0,
-              "gf": 45,
-              "ga": 13,
               "points": 12
             },
             {
@@ -31739,10 +31759,10 @@
               "provider_team_id": 909,
               "provider_division_id": 4293,
               "team_name": "Baldon Sports Lions",
-              "played": 8,
+              "played": 9,
               "won": 2,
               "drawn": 2,
-              "lost": 4,
+              "lost": 5,
               "gf": 18,
               "ga": 27,
               "points": 6
