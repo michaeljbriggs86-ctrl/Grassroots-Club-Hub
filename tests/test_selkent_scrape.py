@@ -482,6 +482,29 @@ class LeagueOutcomeRegressionTests(unittest.TestCase):
                 self.assertEqual(parse_published_results(self.source().replace("W - L", outcome)),
                                  self.expected_results)
 
+    def test_verified_void_result_does_not_block_fixtures_or_publish_a_score(self):
+        # Synthetic substitution matching the literal provider status observed
+        # in resultsTable/4288 on 2026-12-16. Keep all numeric rows intact.
+        html = self.source().replace("W - L", "void")
+        self.assertEqual(parse_published_results(html), self.expected_results)
+        payload, _targets = self.payload(html)
+        self.assertEqual(len(payload["age_groups"]), 6)
+        self.assertTrue(all(entry["fixtures"] for entry in payload["age_groups"]))
+        self.assertEqual(next(entry for entry in payload["age_groups"]
+                              if entry["age_group"] == "U12")["published_results"],
+                         self.collected_results())
+        for outcome in ["VOID", "void awarded", "void - 1"]:
+            with self.subTest(outcome=outcome), self.assertRaises(UnverifiedPublishedResultsMarkupError):
+                parse_published_results(self.source().replace("W - L", outcome))
+        for team_index in [0, 1]:
+            soup, score, row = self.outcome_row()
+            score.string = "void"
+            row.select(".resultTeam")[team_index].clear()
+            with self.subTest(missing_team=team_index), self.assertRaises(UnverifiedPublishedResultsMarkupError):
+                parse_published_results(str(soup))
+        with self.assertRaises(UnverifiedPublishedResultsMarkupError):
+            parse_published_results(html.replace("1 - 0", "Awarded", 1))
+
     def test_unknown_outcomes_do_not_hide_behind_a_recognised_walkover(self):
         for outcome in ["W - W", "L - L", "W - 0", "0 - L", "P - P", "w - l",
                         "W — L", "W - L awarded", "Awarded", "Won on penalties"]:

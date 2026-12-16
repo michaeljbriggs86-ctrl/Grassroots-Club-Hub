@@ -591,9 +591,11 @@ def parse_published_results(html: str) -> list[dict[str, Any]]:
             home = _normalise_text(teams[0].get_text(" ", strip=True))
             away = _normalise_text(teams[1].get_text(" ", strip=True))
             # Verified resultsTable/4250 on 2026-10-16 uses W - L.
-            # As with cup outcomes, these are not numeric goal scores.
-            if home and away and re.fullmatch(
-                r"(?:W\s*-\s*L|L\s*-\s*W)", score_text
+            # Verified resultsTable/4288 on 2026-12-16 uses literal "void".
+            # Neither is a numeric goal score; both teams must be present.
+            if home and away and (
+                score_text == "void"
+                or re.fullmatch(r"(?:W\s*-\s*L|L\s*-\s*W)", score_text)
             ):
                 continue
             if not score_match or not home or not away:
