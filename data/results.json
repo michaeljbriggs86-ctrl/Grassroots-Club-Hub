@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "provider": "Selkent",
-  "last_updated": "2026-12-17T12:02:40.580790+00:00",
-  "cup_results_last_updated": "2026-12-17T12:02:40.580790+00:00",
-  "cup_results_last_attempted": "2026-12-17T12:02:40.580790+00:00",
+  "last_updated": "2026-12-17T21:37:30.893889+00:00",
+  "cup_results_last_updated": "2026-12-17T21:37:30.893889+00:00",
+  "cup_results_last_attempted": "2026-12-17T21:37:30.893889+00:00",
   "cup_results_status": "verified_current",
   "fixture_agegroup_discovery_source": "selkent_divisions_all",
   "coverage": {
@@ -14877,16 +14877,6 @@
         {
           "date": "2026-12-20",
           "division_name": "Under 13C Silver",
-          "home": "L.I.C. FC",
-          "away": "Blue Stars Elite FC",
-          "provider_team_ids": [
-            "45",
-            "835"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 13C Silver",
           "home": "Long Lane Tigers",
           "away": "Cray Valley (PM) FC Black",
           "provider_team_ids": [
@@ -15470,7 +15460,7 @@
         },
         {
           "division_name": "Under 13C Silver",
-          "updated_at_text": "13/12/26 15:45:08",
+          "updated_at_text": "17/12/26 17:32:28",
           "source_order_authoritative_for_ties": false,
           "source_disclaimer": "Note: Table does not yet take account of rules for determining winner if teams on equal points",
           "rows": [
@@ -15479,68 +15469,42 @@
               "provider_team_id": 791,
               "provider_division_id": 4263,
               "team_name": "Palace Knights",
-              "played": 9,
-              "won": 7,
+              "played": 8,
+              "won": 6,
               "drawn": 2,
               "lost": 0,
-              "gf": 42,
+              "gf": 31,
               "ga": 8,
-              "points": 16
+              "points": 14
             },
             {
               "row_order": 2,
               "provider_team_id": 217,
               "provider_division_id": 4263,
               "team_name": "Lewisham Borough VIPERS",
-              "played": 8,
-              "won": 5,
+              "played": 7,
+              "won": 4,
               "drawn": 1,
               "lost": 2,
-              "gf": 21,
+              "gf": 18,
               "ga": 11,
-              "points": 11
+              "points": 9
             },
             {
               "row_order": 3,
               "provider_team_id": 45,
               "provider_division_id": 4263,
               "team_name": "L.I.C. FC",
-              "played": 9,
-              "won": 5,
+              "played": 8,
+              "won": 4,
               "drawn": 0,
               "lost": 4,
-              "gf": 26,
-              "ga": 21,
-              "points": 10
+              "gf": 16,
+              "ga": 20,
+              "points": 8
             },
             {
               "row_order": 4,
-              "provider_team_id": 74,
-              "provider_division_id": 4263,
-              "team_name": "Ballers SE Yellow",
-              "played": 9,
-              "won": 4,
-              "drawn": 2,
-              "lost": 3,
-              "gf": 34,
-              "ga": 22,
-              "points": 10
-            },
-            {
-              "row_order": 5,
-              "provider_team_id": 304,
-              "provider_division_id": 4263,
-              "team_name": "Cray Valley (PM) FC Black",
-              "played": 8,
-              "won": 4,
-              "drawn": 2,
-              "lost": 2,
-              "gf": 30,
-              "ga": 19,
-              "points": 10
-            },
-            {
-              "row_order": 6,
               "provider_team_id": 999,
               "provider_division_id": 4263,
               "team_name": "Mighty Warriors FC",
@@ -15553,41 +15517,54 @@
               "points": 8
             },
             {
+              "row_order": 5,
+              "provider_team_id": 74,
+              "provider_division_id": 4263,
+              "team_name": "Ballers SE Yellow",
+              "played": 8,
+              "won": 3,
+              "drawn": 2,
+              "lost": 3,
+              "gf": 18,
+              "ga": 21,
+              "points": 8
+            },
+            {
+              "row_order": 6,
+              "provider_team_id": 304,
+              "provider_division_id": 4263,
+              "team_name": "Cray Valley (PM) FC Black",
+              "played": 7,
+              "won": 3,
+              "drawn": 2,
+              "lost": 2,
+              "gf": 30,
+              "ga": 19,
+              "points": 8
+            },
+            {
               "row_order": 7,
               "provider_team_id": 382,
               "provider_division_id": 4263,
               "team_name": "Long Lane Tigers",
-              "played": 7,
-              "won": 3,
+              "played": 6,
+              "won": 2,
               "drawn": 1,
               "lost": 3,
-              "gf": 24,
+              "gf": 16,
               "ga": 16,
-              "points": 7
+              "points": 5
             },
             {
               "row_order": 8,
               "provider_team_id": 859,
               "provider_division_id": 4263,
               "team_name": "Blackheath Rhinos Blue",
-              "played": 10,
-              "won": 1,
+              "played": 9,
+              "won": 0,
               "drawn": 0,
               "lost": 9,
               "gf": 13,
-              "ga": 48,
-              "points": 2
-            },
-            {
-              "row_order": 9,
-              "provider_team_id": 835,
-              "provider_division_id": 4263,
-              "team_name": "Blue Stars Elite FC",
-              "played": 7,
-              "won": 0,
-              "drawn": 0,
-              "lost": 7,
-              "gf": 2,
               "ga": 48,
               "points": 0
             }
@@ -17342,7 +17319,7 @@
         },
         {
           "date": "2026-11-08",
-          "home": "Blue Stars Elite FC",
+          "home": "Blue Stars Elite FC (withdrawn)",
           "away": "Ballers SE Yellow",
           "homeGoals": 1,
           "awayGoals": 16,
@@ -17414,7 +17391,7 @@
         },
         {
           "date": "2026-10-18",
-          "home": "Blue Stars Elite FC",
+          "home": "Blue Stars Elite FC (withdrawn)",
           "away": "L.I.C. FC",
           "homeGoals": 1,
           "awayGoals": 10,
@@ -17433,7 +17410,7 @@
         {
           "date": "2026-10-11",
           "home": "Palace Knights",
-          "away": "Blue Stars Elite FC",
+          "away": "Blue Stars Elite FC (withdrawn)",
           "homeGoals": 11,
           "awayGoals": 0,
           "provider_division_id": 4263,
@@ -17450,7 +17427,7 @@
         },
         {
           "date": "2026-10-04",
-          "home": "Blue Stars Elite FC",
+          "home": "Blue Stars Elite FC (withdrawn)",
           "away": "Long Lane Tigers",
           "homeGoals": 0,
           "awayGoals": 8,
@@ -17478,7 +17455,7 @@
         {
           "date": "2026-09-27",
           "home": "Lewisham Borough VIPERS",
-          "away": "Blue Stars Elite FC",
+          "away": "Blue Stars Elite FC (withdrawn)",
           "homeGoals": 3,
           "awayGoals": 0,
           "provider_division_id": 4263,
@@ -26434,7 +26411,7 @@
         },
         {
           "division_name": "Under 17 Division Three",
-          "updated_at_text": "13/12/26 15:03:09",
+          "updated_at_text": "17/12/26 19:13:39",
           "source_order_authoritative_for_ties": false,
           "source_disclaimer": "Note: Table does not yet take account of rules for determining winner if teams on equal points",
           "rows": [
@@ -26505,6 +26482,19 @@
             },
             {
               "row_order": 6,
+              "provider_team_id": 909,
+              "provider_division_id": 4293,
+              "team_name": "Baldon Sports Lions",
+              "played": 11,
+              "won": 3,
+              "drawn": 2,
+              "lost": 6,
+              "gf": 18,
+              "ga": 28,
+              "points": 8
+            },
+            {
+              "row_order": 7,
               "provider_team_id": 870,
               "provider_division_id": 4293,
               "team_name": "Blackheath Rhinos Grey",
@@ -26517,7 +26507,7 @@
               "points": 6
             },
             {
-              "row_order": 7,
+              "row_order": 8,
               "provider_team_id": 578,
               "provider_division_id": 4293,
               "team_name": "Punjab United",
@@ -26530,27 +26520,14 @@
               "points": 6
             },
             {
-              "row_order": 8,
-              "provider_team_id": 909,
-              "provider_division_id": 4293,
-              "team_name": "Baldon Sports Lions",
-              "played": 10,
-              "won": 2,
-              "drawn": 2,
-              "lost": 6,
-              "gf": 18,
-              "ga": 28,
-              "points": 6
-            },
-            {
               "row_order": 9,
               "provider_team_id": 2058,
               "provider_division_id": 4293,
               "team_name": "Dartford Celtic",
-              "played": 8,
+              "played": 9,
               "won": 2,
               "drawn": 0,
-              "lost": 6,
+              "lost": 7,
               "gf": 10,
               "ga": 39,
               "points": 4
