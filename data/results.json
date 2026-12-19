@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "provider": "Selkent",
-  "last_updated": "2026-12-19T02:59:15.219523+00:00",
-  "cup_results_last_updated": "2026-12-19T02:59:15.219523+00:00",
-  "cup_results_last_attempted": "2026-12-19T02:59:15.219523+00:00",
+  "last_updated": "2026-12-19T11:13:32.541317+00:00",
+  "cup_results_last_updated": "2026-12-19T11:13:32.541317+00:00",
+  "cup_results_last_attempted": "2026-12-19T11:13:32.541317+00:00",
   "cup_results_status": "verified_current",
   "fixture_agegroup_discovery_source": "selkent_divisions_all",
   "coverage": {
