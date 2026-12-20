@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "provider": "Selkent",
-  "last_updated": "2026-12-20T16:30:12.950617+00:00",
-  "cup_results_last_updated": "2026-12-20T16:30:12.950617+00:00",
-  "cup_results_last_attempted": "2026-12-20T16:30:12.950617+00:00",
+  "last_updated": "2026-12-20T18:50:21.955967+00:00",
+  "cup_results_last_updated": "2026-12-20T18:50:21.955967+00:00",
+  "cup_results_last_attempted": "2026-12-20T18:50:21.955967+00:00",
   "cup_results_status": "verified_current",
   "fixture_agegroup_discovery_source": "selkent_divisions_all",
   "coverage": {
@@ -298,46 +298,6 @@
         },
         {
           "date": "2026-12-20",
-          "division_name": "Under 8A Navy",
-          "home": "Cray Wanderers Cobras",
-          "away": "Hayden Youth Bulldogs",
-          "provider_team_ids": [
-            "574",
-            "425"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8A Navy",
-          "home": "Hayden Youth Bulldogs",
-          "away": "Cray Wanderers Cobras",
-          "provider_team_ids": [
-            "425",
-            "574"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8A Silver",
-          "home": "Dulwich Hamlet JFC Pink",
-          "away": "Dynamo Youth",
-          "provider_team_ids": [
-            "515",
-            "533"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8A Silver",
-          "home": "Dynamo Youth",
-          "away": "Dulwich Hamlet JFC Pink",
-          "provider_team_ids": [
-            "533",
-            "515"
-          ]
-        },
-        {
-          "date": "2026-12-20",
           "division_name": "Under 8A Silver",
           "home": "Lewisham Project Gold",
           "away": "Regans FC Black",
@@ -438,122 +398,12 @@
         },
         {
           "date": "2026-12-20",
-          "division_name": "Under 8B Red",
-          "home": "Baldon Sports Tigers",
-          "away": "Cray Wanderers Tigers",
-          "provider_team_ids": [
-            "781",
-            "573"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8B Red",
-          "home": "Beacons Red",
-          "away": "Junior Reds Valiants",
-          "provider_team_ids": [
-            "925",
-            "265"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8B Red",
-          "home": "Cray Wanderers Tigers",
-          "away": "Baldon Sports Tigers",
-          "provider_team_ids": [
-            "573",
-            "781"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8B Red",
-          "home": "Cray Wanderers Wolves",
-          "away": "Foots Cray Lions Yellow",
-          "provider_team_ids": [
-            "583",
-            "709"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8B Red",
-          "home": "Erith & Belvedere",
-          "away": "London Legends Gold",
-          "provider_team_ids": [
-            "482",
-            "1014"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8B Red",
-          "home": "Foots Cray Lions Yellow",
-          "away": "Cray Wanderers Wolves",
-          "provider_team_ids": [
-            "709",
-            "583"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8B Red",
-          "home": "Junior Reds Valiants",
-          "away": "Beacons Red",
-          "provider_team_ids": [
-            "265",
-            "925"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8B Red",
-          "home": "London Legends Gold",
-          "away": "Erith & Belvedere",
-          "provider_team_ids": [
-            "1014",
-            "482"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8B Red",
-          "home": "Teviot Rangers Red",
-          "away": "Vikings FC Red",
-          "provider_team_ids": [
-            "753",
-            "554"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8B Red",
-          "home": "Vikings FC Red",
-          "away": "Teviot Rangers Red",
-          "provider_team_ids": [
-            "554",
-            "753"
-          ]
-        },
-        {
-          "date": "2026-12-20",
           "division_name": "Under 8B Silver",
           "home": "AFC Lewisham Blue",
           "away": "Regans FC Blue",
           "provider_team_ids": [
             "248",
             "447"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8B Silver",
-          "home": "Dulwich Village Orange",
-          "away": "Kekoa Black",
-          "provider_team_ids": [
-            "224",
-            "988"
           ]
         },
         {
@@ -574,16 +424,6 @@
           "provider_team_ids": [
             "291",
             "225"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8B Silver",
-          "home": "Kekoa Black",
-          "away": "Dulwich Village Orange",
-          "provider_team_ids": [
-            "988",
-            "224"
           ]
         },
         {
@@ -732,36 +572,6 @@
         {
           "date": "2026-12-20",
           "division_name": "Under 9C Silver",
-          "home": "Dynamo Youth Silver",
-          "away": "Wildcats FS Club Lions",
-          "provider_team_ids": [
-            "2134",
-            "242"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 9C Silver",
-          "home": "Fisher Youth",
-          "away": "Palace Knights Yellow",
-          "provider_team_ids": [
-            "294",
-            "796"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 9C Silver",
-          "home": "Kekoa Red",
-          "away": "Dulwich Hamlet JFC Pink",
-          "provider_team_ids": [
-            "990",
-            "2104"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 9C Silver",
           "home": "ShooterBallers FC",
           "away": "KSI Coaching FC White",
           "provider_team_ids": [
@@ -782,41 +592,11 @@
         {
           "date": "2026-12-20",
           "division_name": "Under 9D Navy",
-          "home": "Dartford Royals Blue",
-          "away": "Shooters Hill AFC Gunners",
-          "provider_team_ids": [
-            "2103",
-            "968"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 9D Navy",
-          "home": "Eversley Rangers Red",
-          "away": "Erith Town Selkent",
-          "provider_team_ids": [
-            "2100",
-            "338"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 9D Navy",
           "home": "Junior Reds Sabres",
           "away": "Junior Reds Athletic",
           "provider_team_ids": [
             "139",
             "319"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 9D Navy",
-          "home": "Welling Sport",
-          "away": "Slade Green Knights",
-          "provider_team_ids": [
-            "108",
-            "93"
           ]
         },
         {
@@ -842,31 +622,11 @@
         {
           "date": "2026-12-20",
           "division_name": "Under 9D Silver",
-          "home": "Deptford United",
-          "away": "Baldon Sports Tigers",
-          "provider_team_ids": [
-            "944",
-            "2152"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 9D Silver",
           "home": "Lewisham Borough Cobras",
           "away": "Blackheath Rhinos White",
           "provider_team_ids": [
             "287",
             "849"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 9D Silver",
-          "home": "S.E. Eagles FC",
-          "away": "Blackheath Rhinos Grey",
-          "provider_team_ids": [
-            "471",
-            "2236"
           ]
         }
       ],
@@ -895,51 +655,11 @@
         {
           "date": "2026-12-20",
           "division_name": "Under 10B Navy",
-          "home": "Hayden Youth Pumas",
-          "away": "Erith Town Black",
-          "provider_team_ids": [
-            "430",
-            "374"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10B Navy",
           "home": "Parkwood Rangers Titans",
           "away": "Sutton Athletic Whites",
           "provider_team_ids": [
             "147",
             "777"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10B Navy",
-          "home": "ST Sports FC City",
-          "away": "Metrogas FC Red",
-          "provider_team_ids": [
-            "7",
-            "822"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10B Silver",
-          "home": "AFC Lewisham White",
-          "away": "London Legends white",
-          "provider_team_ids": [
-            "2240",
-            "1020"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10B Silver",
-          "home": "Ballers SE Blue",
-          "away": "Fisher Youth",
-          "provider_team_ids": [
-            "69",
-            "948"
           ]
         },
         {
@@ -950,16 +670,6 @@
           "provider_team_ids": [
             "517",
             "987"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10B Silver",
-          "home": "Lewisham Project Gold",
-          "away": "Ballers SE Yellow",
-          "provider_team_ids": [
-            "2122",
-            "70"
           ]
         },
         {
@@ -1005,16 +715,6 @@
         {
           "date": "2026-12-20",
           "division_name": "Under 10C Navy",
-          "home": "ST Sports FC Blue",
-          "away": "Fleetdown United orange",
-          "provider_team_ids": [
-            "8",
-            "698"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10C Navy",
           "home": "Sutton Athletic Greens",
           "away": "Punjab United",
           "provider_team_ids": [
@@ -1030,16 +730,6 @@
           "provider_team_ids": [
             "164",
             "889"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10C Orange",
-          "home": "Shooters Hill AFC Royals",
-          "away": "Welling United Blue",
-          "provider_team_ids": [
-            "973",
-            "883"
           ]
         },
         {
@@ -1084,32 +774,12 @@
         },
         {
           "date": "2026-12-20",
-          "division_name": "Under 10C Red",
-          "home": "Welling Sport",
-          "away": "Blackheath Village White",
-          "provider_team_ids": [
-            "107",
-            "1054"
-          ]
-        },
-        {
-          "date": "2026-12-20",
           "division_name": "Under 10C Silver",
           "home": "Dulwich Village White",
           "away": "Mighty Warriors FC Eagles",
           "provider_team_ids": [
             "230",
             "997"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10C Silver",
-          "home": "Gipsy Hill FC Whites",
-          "away": "Ballers SE White",
-          "provider_team_ids": [
-            "841",
-            "1030"
           ]
         },
         {
@@ -1134,36 +804,6 @@
         },
         {
           "date": "2026-12-20",
-          "division_name": "Under 10C Silver",
-          "home": "Wildcats FS Club Lions",
-          "away": "The Bosco FC Dons",
-          "provider_team_ids": [
-            "240",
-            "404"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10D Silver",
-          "home": "Braves Sporting Club",
-          "away": "Dulwich Hamlet JFC Navy",
-          "provider_team_ids": [
-            "784",
-            "703"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10D Silver",
-          "home": "Greenwich Peninsula Tigers",
-          "away": "Deptford United",
-          "provider_team_ids": [
-            "2110",
-            "348"
-          ]
-        },
-        {
-          "date": "2026-12-20",
           "division_name": "Under 10D Silver",
           "home": "Junior Reds Titans",
           "away": "Athenlay",
@@ -1184,32 +824,12 @@
         },
         {
           "date": "2026-12-20",
-          "division_name": "Under 10D Silver",
-          "home": "Wildcats FS Club Tigers",
-          "away": "Lewisham Youth",
-          "provider_team_ids": [
-            "241",
-            "56"
-          ]
-        },
-        {
-          "date": "2026-12-20",
           "division_name": "Under 10D White",
           "home": "Baldon Sports Panthers",
           "away": "Kidbrooke Kings",
           "provider_team_ids": [
             "906",
             "438"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10D White",
-          "home": "Samuel Montagu Green",
-          "away": "Junior Reds Warriors",
-          "provider_team_ids": [
-            "313",
-            "2136"
           ]
         },
         {
@@ -1235,16 +855,6 @@
       "agegroup_id": 5,
       "age_group": "U11",
       "fixtures": [
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 11B",
-          "home": "Ballers SE Yellow",
-          "away": "Kekoa Red",
-          "provider_team_ids": [
-            "72",
-            "993"
-          ]
-        },
         {
           "date": "2026-12-20",
           "division_name": "Under 11B",
@@ -2146,7 +1756,7 @@
         },
         {
           "division_name": "Under 12A Silver",
-          "updated_at_text": "20/12/26 13:32:21",
+          "updated_at_text": "20/12/26 17:27:51",
           "source_order_authoritative_for_ties": false,
           "source_disclaimer": "Note: Table does not yet take account of rules for determining winner if teams on equal points",
           "rows": [
@@ -2155,13 +1765,13 @@
               "provider_team_id": 794,
               "provider_division_id": 4250,
               "team_name": "Metrogas FC Red",
-              "played": 10,
-              "won": 7,
+              "played": 11,
+              "won": 8,
               "drawn": 0,
               "lost": 3,
-              "gf": 29,
-              "ga": 16,
-              "points": 14
+              "gf": 31,
+              "ga": 17,
+              "points": 16
             },
             {
               "row_order": 2,
@@ -2194,12 +1804,12 @@
               "provider_team_id": 537,
               "provider_division_id": 4250,
               "team_name": "Dynamo Youth Silver",
-              "played": 4,
+              "played": 5,
               "won": 4,
               "drawn": 0,
-              "lost": 0,
-              "gf": 8,
-              "ga": 3,
+              "lost": 1,
+              "gf": 9,
+              "ga": 5,
               "points": 8
             },
             {
@@ -4182,6 +3792,15 @@
           "away": "London Legends Gold",
           "homeGoals": 3,
           "awayGoals": 2,
+          "provider_division_id": 4250,
+          "division_name": "Under 12A Silver"
+        },
+        {
+          "date": "2026-12-20",
+          "home": "Metrogas FC Red",
+          "away": "Dynamo Youth Silver",
+          "homeGoals": 2,
+          "awayGoals": 1,
           "provider_division_id": 4250,
           "division_name": "Under 12A Silver"
         },
@@ -23893,7 +23512,7 @@
         },
         {
           "division_name": "Under 16B Navy",
-          "updated_at_text": "20/12/26 16:25:03",
+          "updated_at_text": "20/12/26 17:22:11",
           "source_order_authoritative_for_ties": false,
           "source_disclaimer": "Note: Table does not yet take account of rules for determining winner if teams on equal points",
           "rows": [
@@ -23902,26 +23521,26 @@
               "provider_team_id": 982,
               "provider_division_id": 4287,
               "team_name": "Welling United white",
-              "played": 10,
-              "won": 9,
+              "played": 11,
+              "won": 10,
               "drawn": 1,
               "lost": 0,
-              "gf": 26,
-              "ga": 5,
-              "points": 19
+              "gf": 29,
+              "ga": 6,
+              "points": 21
             },
             {
               "row_order": 2,
               "provider_team_id": 315,
               "provider_division_id": 4287,
               "team_name": "Samuel Montagu Green",
-              "played": 9,
-              "won": 6,
+              "played": 10,
+              "won": 7,
               "drawn": 0,
               "lost": 3,
-              "gf": 37,
-              "ga": 16,
-              "points": 12
+              "gf": 40,
+              "ga": 17,
+              "points": 14
             },
             {
               "row_order": 3,
@@ -23954,12 +23573,12 @@
               "provider_team_id": 2049,
               "provider_division_id": 4287,
               "team_name": "Barnehurst FC",
-              "played": 9,
+              "played": 10,
               "won": 4,
               "drawn": 1,
-              "lost": 4,
-              "gf": 27,
-              "ga": 16,
+              "lost": 5,
+              "gf": 28,
+              "ga": 19,
               "points": 9
             },
             {
@@ -23993,12 +23612,12 @@
               "provider_team_id": 303,
               "provider_division_id": 4287,
               "team_name": "Cray Valley (PM) FC Black",
-              "played": 8,
+              "played": 9,
               "won": 4,
               "drawn": 0,
-              "lost": 4,
-              "gf": 30,
-              "ga": 14,
+              "lost": 5,
+              "gf": 31,
+              "ga": 17,
               "points": 8
             },
             {
@@ -24006,13 +23625,13 @@
               "provider_team_id": 557,
               "provider_division_id": 4287,
               "team_name": "Vikings FC Red",
-              "played": 7,
-              "won": 2,
+              "played": 8,
+              "won": 3,
               "drawn": 2,
               "lost": 3,
-              "gf": 6,
+              "gf": 10,
               "ga": 13,
-              "points": 6
+              "points": 8
             },
             {
               "row_order": 10,
@@ -24032,12 +23651,12 @@
               "provider_team_id": 871,
               "provider_division_id": 4287,
               "team_name": "Falconwood FC White",
-              "played": 9,
+              "played": 10,
               "won": 2,
               "drawn": 0,
-              "lost": 7,
+              "lost": 8,
               "gf": 16,
-              "ga": 49,
+              "ga": 53,
               "points": 4
             }
           ],
@@ -24771,8 +24390,35 @@
         },
         {
           "date": "2026-12-20",
+          "home": "Barnehurst FC",
+          "away": "Samuel Montagu Green",
+          "homeGoals": 1,
+          "awayGoals": 3,
+          "provider_division_id": 4287,
+          "division_name": "Under 16B Navy"
+        },
+        {
+          "date": "2026-12-20",
+          "home": "Falconwood FC White",
+          "away": "Vikings FC Red",
+          "homeGoals": 0,
+          "awayGoals": 4,
+          "provider_division_id": 4287,
+          "division_name": "Under 16B Navy"
+        },
+        {
+          "date": "2026-12-20",
           "home": "Foots Cray Lions",
           "away": "Junior Reds Knights",
+          "homeGoals": 3,
+          "awayGoals": 1,
+          "provider_division_id": 4287,
+          "division_name": "Under 16B Navy"
+        },
+        {
+          "date": "2026-12-20",
+          "home": "Welling United white",
+          "away": "Cray Valley (PM) FC Black",
           "homeGoals": 3,
           "awayGoals": 1,
           "provider_division_id": 4287,
@@ -26726,7 +26372,7 @@
       "standings": [
         {
           "division_name": "Under 17 Division One",
-          "updated_at_text": "20/12/26 16:04:35",
+          "updated_at_text": "20/12/26 16:39:08",
           "source_order_authoritative_for_ties": false,
           "source_disclaimer": "Note: Table does not yet take account of rules for determining winner if teams on equal points",
           "rows": [
@@ -26784,29 +26430,29 @@
             },
             {
               "row_order": 5,
-              "provider_team_id": 803,
-              "provider_division_id": 4291,
-              "team_name": "Metrogas FC Selkent",
-              "played": 8,
-              "won": 3,
-              "drawn": 1,
-              "lost": 4,
-              "gf": 13,
-              "ga": 16,
-              "points": 7
-            },
-            {
-              "row_order": 6,
               "provider_team_id": 279,
               "provider_division_id": 4291,
               "team_name": "Dulwich Village White",
-              "played": 9,
-              "won": 3,
+              "played": 10,
+              "won": 4,
               "drawn": 0,
               "lost": 6,
-              "gf": 18,
+              "gf": 21,
+              "ga": 21,
+              "points": 8
+            },
+            {
+              "row_order": 6,
+              "provider_team_id": 803,
+              "provider_division_id": 4291,
+              "team_name": "Metrogas FC Selkent",
+              "played": 9,
+              "won": 3,
+              "drawn": 1,
+              "lost": 5,
+              "gf": 15,
               "ga": 19,
-              "points": 6
+              "points": 7
             },
             {
               "row_order": 7,
@@ -26978,7 +26624,7 @@
         },
         {
           "division_name": "Under 17 Division Three",
-          "updated_at_text": "20/12/26 15:09:51",
+          "updated_at_text": "20/12/26 18:01:29",
           "source_order_authoritative_for_ties": false,
           "source_disclaimer": "Note: Table does not yet take account of rules for determining winner if teams on equal points",
           "rows": [
@@ -27013,13 +26659,13 @@
               "provider_team_id": 369,
               "provider_division_id": 4293,
               "team_name": "Junior Reds Titans",
-              "played": 10,
-              "won": 6,
+              "played": 11,
+              "won": 7,
               "drawn": 1,
               "lost": 3,
-              "gf": 37,
-              "ga": 14,
-              "points": 13
+              "gf": 48,
+              "ga": 15,
+              "points": 15
             },
             {
               "row_order": 4,
@@ -27065,12 +26711,12 @@
               "provider_team_id": 870,
               "provider_division_id": 4293,
               "team_name": "Blackheath Rhinos Grey",
-              "played": 10,
+              "played": 11,
               "won": 3,
               "drawn": 0,
-              "lost": 7,
-              "gf": 31,
-              "ga": 42,
+              "lost": 8,
+              "gf": 32,
+              "ga": 53,
               "points": 6
             },
             {
@@ -27117,6 +26763,15 @@
         }
       ],
       "published_results": [
+        {
+          "date": "2026-12-20",
+          "home": "Dulwich Village White",
+          "away": "Metrogas FC Selkent",
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "provider_division_id": 4291,
+          "division_name": "Under 17 Division One"
+        },
         {
           "date": "2026-12-20",
           "home": "Foots Cray Lions Yellow",
@@ -27800,6 +27455,15 @@
           "awayGoals": 2,
           "provider_division_id": 4292,
           "division_name": "Under 17 Division Two"
+        },
+        {
+          "date": "2026-12-20",
+          "home": "Blackheath Rhinos Grey",
+          "away": "Junior Reds Titans",
+          "homeGoals": 1,
+          "awayGoals": 11,
+          "provider_division_id": 4293,
+          "division_name": "Under 17 Division Three"
         },
         {
           "date": "2026-12-20",
@@ -28520,12 +28184,25 @@
       "standings": [
         {
           "division_name": "Senior Division One",
-          "updated_at_text": "20/12/26 14:18:25",
+          "updated_at_text": "20/12/26 17:13:50",
           "source_order_authoritative_for_ties": false,
           "source_disclaimer": "Note: Table does not yet take account of rules for determining winner if teams on equal points",
           "rows": [
             {
               "row_order": 1,
+              "provider_team_id": 645,
+              "provider_division_id": 4295,
+              "team_name": "Hillyfielders Hawks",
+              "played": 9,
+              "won": 6,
+              "drawn": 2,
+              "lost": 1,
+              "gf": 25,
+              "ga": 10,
+              "points": 14
+            },
+            {
+              "row_order": 2,
               "provider_team_id": 123,
               "provider_division_id": 4295,
               "team_name": "FC Elmstead",
@@ -28536,19 +28213,6 @@
               "gf": 24,
               "ga": 6,
               "points": 13
-            },
-            {
-              "row_order": 2,
-              "provider_team_id": 645,
-              "provider_division_id": 4295,
-              "team_name": "Hillyfielders Hawks",
-              "played": 8,
-              "won": 5,
-              "drawn": 2,
-              "lost": 1,
-              "gf": 22,
-              "ga": 8,
-              "points": 12
             },
             {
               "row_order": 3,
@@ -28581,12 +28245,12 @@
               "provider_team_id": 155,
               "provider_division_id": 4295,
               "team_name": "Parkwood Rangers PFA",
-              "played": 6,
+              "played": 7,
               "won": 3,
               "drawn": 1,
-              "lost": 2,
-              "gf": 17,
-              "ga": 15,
+              "lost": 3,
+              "gf": 19,
+              "ga": 18,
               "points": 7
             },
             {
@@ -28633,12 +28297,25 @@
         },
         {
           "division_name": "Senior Division Two",
-          "updated_at_text": "20/12/26 15:09:18",
+          "updated_at_text": "20/12/26 17:16:29",
           "source_order_authoritative_for_ties": false,
           "source_disclaimer": "Note: Table does not yet take account of rules for determining winner if teams on equal points",
           "rows": [
             {
               "row_order": 1,
+              "provider_team_id": 1032,
+              "provider_division_id": 4296,
+              "team_name": "Fleetdown United",
+              "played": 9,
+              "won": 6,
+              "drawn": 2,
+              "lost": 1,
+              "gf": 26,
+              "ga": 10,
+              "points": 14
+            },
+            {
+              "row_order": 2,
               "provider_team_id": 320,
               "provider_division_id": 4296,
               "team_name": "Cray Valley (PM) FC",
@@ -28649,19 +28326,6 @@
               "gf": 28,
               "ga": 16,
               "points": 13
-            },
-            {
-              "row_order": 2,
-              "provider_team_id": 1032,
-              "provider_division_id": 4296,
-              "team_name": "Fleetdown United",
-              "played": 8,
-              "won": 5,
-              "drawn": 2,
-              "lost": 1,
-              "gf": 22,
-              "ga": 9,
-              "points": 12
             },
             {
               "row_order": 3,
@@ -28694,12 +28358,12 @@
               "provider_team_id": 102,
               "provider_division_id": 4296,
               "team_name": "Slade Green Knights",
-              "played": 8,
+              "played": 9,
               "won": 4,
               "drawn": 2,
-              "lost": 2,
-              "gf": 22,
-              "ga": 11,
+              "lost": 3,
+              "gf": 23,
+              "ga": 15,
               "points": 10
             },
             {
@@ -28772,6 +28436,15 @@
           "date": "2026-12-20",
           "home": "Dulwich Village White",
           "away": "FC Elmstead",
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "provider_division_id": 4295,
+          "division_name": "Senior Division One"
+        },
+        {
+          "date": "2026-12-20",
+          "home": "Parkwood Rangers PFA",
+          "away": "Hillyfielders Hawks",
           "homeGoals": 2,
           "awayGoals": 3,
           "provider_division_id": 4295,
@@ -29046,6 +28719,15 @@
           "awayGoals": 1,
           "provider_division_id": 4295,
           "division_name": "Senior Division One"
+        },
+        {
+          "date": "2026-12-20",
+          "home": "Fleetdown United",
+          "away": "Slade Green Knights",
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "provider_division_id": 4296,
+          "division_name": "Senior Division Two"
         },
         {
           "date": "2026-12-20",
@@ -29702,26 +29384,6 @@
         {
           "date": "2026-12-20",
           "division_name": "Under 8X Green",
-          "home": "AFC Lewisham White",
-          "away": "Cray Wanderers Cobras",
-          "provider_team_ids": [
-            "2144",
-            "569"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8X Green",
-          "home": "Cray Wanderers Cobras",
-          "away": "AFC Lewisham White",
-          "provider_team_ids": [
-            "569",
-            "2144"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8X Green",
           "home": "Foots Cray Lions Red",
           "away": "Long Lane Tigers",
           "provider_team_ids": [
@@ -29807,26 +29469,6 @@
           "provider_team_ids": [
             "2098",
             "2138"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8X Red",
-          "home": "Hayden Youth Bulls",
-          "away": "Hayden Youth Falcons",
-          "provider_team_ids": [
-            "421",
-            "422"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8X Red",
-          "home": "Hayden Youth Falcons",
-          "away": "Hayden Youth Bulls",
-          "provider_team_ids": [
-            "422",
-            "421"
           ]
         },
         {
@@ -29981,52 +29623,12 @@
         },
         {
           "date": "2026-12-20",
-          "division_name": "Under 8X Yellow",
-          "home": "Cray Wanderers Sharks",
-          "away": "Eversley Rangers",
-          "provider_team_ids": [
-            "570",
-            "324"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 8X Yellow",
-          "home": "Eversley Rangers",
-          "away": "Cray Wanderers Sharks",
-          "provider_team_ids": [
-            "324",
-            "570"
-          ]
-        },
-        {
-          "date": "2026-12-20",
           "division_name": "Under8X Navy",
           "home": "Cray Wanderers Lions",
           "away": "Metrogas FC Red",
           "provider_team_ids": [
             "568",
             "831"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under8X Navy",
-          "home": "Dynamo Youth White",
-          "away": "Lewisham Project Gold",
-          "provider_team_ids": [
-            "2247",
-            "201"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under8X Navy",
-          "home": "Lewisham Project Gold",
-          "away": "Dynamo Youth White",
-          "provider_team_ids": [
-            "201",
-            "2247"
           ]
         },
         {
@@ -30064,26 +29666,6 @@
         },
         {
           "date": "2026-12-20",
-          "division_name": "Under 10X A Navy",
-          "home": "Cray Wanderers Lions",
-          "away": "ShooterBallers FC Black",
-          "provider_team_ids": [
-            "701",
-            "845"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10X A Silver",
-          "home": "Baldon Sports Lions",
-          "away": "Dulwich Village Black",
-          "provider_team_ids": [
-            "905",
-            "226"
-          ]
-        },
-        {
-          "date": "2026-12-20",
           "division_name": "Under 10X A Silver",
           "home": "Sporting Club Vista Orange",
           "away": "Cray Wanderers Sharks",
@@ -30100,16 +29682,6 @@
           "provider_team_ids": [
             "197",
             "189"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10X B Navy",
-          "home": "Hayden Youth Tigers",
-          "away": "Crayford Arrows Warriors",
-          "provider_team_ids": [
-            "427",
-            "116"
           ]
         },
         {
@@ -30205,41 +29777,11 @@
         {
           "date": "2026-12-20",
           "division_name": "Under 10X C Navy",
-          "home": "ST Sports FC Athletic",
-          "away": "Welling United Red X",
-          "provider_team_ids": [
-            "349",
-            "881"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10X C Navy",
           "home": "Sutton Dynamo FC",
           "away": "Cray Wanderers Piranhas",
           "provider_team_ids": [
             "655",
             "593"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10X C Silver",
-          "home": "Cray Wanderers Wolves",
-          "away": "Beacons Red",
-          "provider_team_ids": [
-            "599",
-            "927"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "division_name": "Under 10X C Silver",
-          "home": "Greenwich Peninsula Jaguars",
-          "away": "Blackheath Village Blue",
-          "provider_team_ids": [
-            "730",
-            "77"
           ]
         },
         {
