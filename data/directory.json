@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T09:54:43.758770+00:00",
+  "last_updated": "2026-12-21T00:59:15.030196+00:00",
   "clubs": [
     {
       "club_id": 514,
@@ -853,6 +853,48 @@
     {
       "age_group": "U8X",
       "agegroup_id": 20,
+      "division_name": "Under 8X A",
+      "teams": [],
+      "team_count_label": "0 teams"
+    },
+    {
+      "age_group": "U8X",
+      "agegroup_id": 20,
+      "division_name": "Under 8X B Navy",
+      "teams": [],
+      "team_count_label": "0 teams"
+    },
+    {
+      "age_group": "U8X",
+      "agegroup_id": 20,
+      "division_name": "Under 8X B Silver",
+      "teams": [],
+      "team_count_label": "0 teams"
+    },
+    {
+      "age_group": "U8X",
+      "agegroup_id": 20,
+      "division_name": "Under 8X C Navy",
+      "teams": [],
+      "team_count_label": "0 teams"
+    },
+    {
+      "age_group": "U8X",
+      "agegroup_id": 20,
+      "division_name": "Under 8X C Silver",
+      "teams": [],
+      "team_count_label": "0 teams"
+    },
+    {
+      "age_group": "U8X",
+      "agegroup_id": 20,
+      "division_name": "Under 8X D Navy",
+      "teams": [],
+      "team_count_label": "0 teams"
+    },
+    {
+      "age_group": "U8X",
+      "agegroup_id": 20,
       "division_name": "Under8X Navy",
       "teams": [
         "Cray Wanderers Lions",
@@ -895,14 +937,13 @@
         "AFC Lewisham White",
         "Boca FC Bears",
         "Cray Wanderers Cobras",
-        "Fisher Youth",
         "Foots Cray Lions Red",
         "Hayden Youth Wolves",
         "Long Lane Tigers",
         "Metrogas FC White",
         "Samuel Montagu Yellow"
       ],
-      "team_count_label": "9 teams"
+      "team_count_label": "8 teams"
     },
     {
       "age_group": "U8X",
@@ -973,6 +1014,13 @@
         "Wildcats FS Club Lions"
       ],
       "team_count_label": "10 teams"
+    },
+    {
+      "age_group": "U8",
+      "agegroup_id": 2,
+      "division_name": "Under 8A",
+      "teams": [],
+      "team_count_label": "0 teams"
     },
     {
       "age_group": "U8",
@@ -2128,7 +2176,6 @@
       "teams": [
         "Ballers SE Yellow",
         "Blackheath Rhinos Blue",
-        "Blue Stars Elite FC",
         "Cray Valley (PM) FC Black",
         "L.I.C. FC",
         "Lewisham Borough VIPERS",
@@ -2136,7 +2183,7 @@
         "Mighty Warriors FC",
         "Palace Knights"
       ],
-      "team_count_label": "9 teams"
+      "team_count_label": "8 teams"
     },
     {
       "age_group": "U13",
@@ -2824,11 +2871,6 @@
       "team_name": "Cray Wanderers Cobras",
       "club_id": 250,
       "club_name": "Cray Wanderers"
-    },
-    {
-      "team_name": "Fisher Youth",
-      "club_id": 395,
-      "club_name": "Fisher Youth"
     },
     {
       "team_name": "Foots Cray Lions Red",
@@ -6309,11 +6351,6 @@
       "team_name": "Blackheath Rhinos Blue",
       "club_id": 409,
       "club_name": "Blackheath Rhinos"
-    },
-    {
-      "team_name": "Blue Stars Elite FC",
-      "club_id": 533,
-      "club_name": "Blue Stars Elite FC"
     },
     {
       "team_name": "Cray Valley (PM) FC Black",
