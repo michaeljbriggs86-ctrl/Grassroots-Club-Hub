@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "provider": "Selkent",
-  "last_updated": "2026-12-22T04:45:04.945281+00:00",
-  "cup_results_last_updated": "2026-12-22T04:45:04.945281+00:00",
-  "cup_results_last_attempted": "2026-12-22T04:45:04.945281+00:00",
+  "last_updated": "2026-12-22T13:08:49.573216+00:00",
+  "cup_results_last_updated": "2026-12-22T13:08:49.573216+00:00",
+  "cup_results_last_attempted": "2026-12-22T13:08:49.573216+00:00",
   "cup_results_status": "verified_current",
   "fixture_agegroup_discovery_source": "selkent_divisions_all",
   "coverage": {
@@ -8446,7 +8446,7 @@
         },
         {
           "division_name": "Under 14C Silver",
-          "updated_at_text": "20/12/26 13:56:56",
+          "updated_at_text": "22/12/26 09:22:59",
           "source_order_authoritative_for_ties": false,
           "source_disclaimer": "Note: Table does not yet take account of rules for determining winner if teams on equal points",
           "rows": [
@@ -8585,7 +8585,7 @@
         },
         {
           "division_name": "Under 14D Navy",
-          "updated_at_text": "20/12/26 11:16:02",
+          "updated_at_text": "22/12/26 10:03:30",
           "source_order_authoritative_for_ties": false,
           "source_disclaimer": "Note: Table does not yet take account of rules for determining winner if teams on equal points",
           "rows": [
@@ -8656,6 +8656,19 @@
             },
             {
               "row_order": 6,
+              "provider_team_id": 103,
+              "provider_division_id": 4278,
+              "team_name": "Slade Green Knights Whites",
+              "played": 10,
+              "won": 2,
+              "drawn": 4,
+              "lost": 4,
+              "gf": 21,
+              "ga": 25,
+              "points": 8
+            },
+            {
+              "row_order": 7,
               "provider_team_id": 594,
               "provider_division_id": 4278,
               "team_name": "AFC Green Court Knights",
@@ -8668,20 +8681,20 @@
               "points": 7
             },
             {
-              "row_order": 7,
-              "provider_team_id": 103,
+              "row_order": 8,
+              "provider_team_id": 979,
               "provider_division_id": 4278,
-              "team_name": "Slade Green Knights Whites",
-              "played": 9,
+              "team_name": "Shooters Hill AFC Cannons",
+              "played": 10,
               "won": 2,
-              "drawn": 3,
-              "lost": 4,
-              "gf": 21,
-              "ga": 25,
-              "points": 7
+              "drawn": 2,
+              "lost": 6,
+              "gf": 19,
+              "ga": 32,
+              "points": 6
             },
             {
-              "row_order": 8,
+              "row_order": 9,
               "provider_team_id": 479,
               "provider_division_id": 4278,
               "team_name": "Hayden Youth Hurricanes",
@@ -8691,19 +8704,6 @@
               "lost": 7,
               "gf": 13,
               "ga": 25,
-              "points": 5
-            },
-            {
-              "row_order": 9,
-              "provider_team_id": 979,
-              "provider_division_id": 4278,
-              "team_name": "Shooters Hill AFC Cannons",
-              "played": 9,
-              "won": 2,
-              "drawn": 1,
-              "lost": 6,
-              "gf": 19,
-              "ga": 32,
               "points": 5
             },
             {
