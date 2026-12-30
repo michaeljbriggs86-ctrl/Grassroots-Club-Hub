@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "provider": "Selkent",
-  "last_updated": "2026-12-30T13:21:53.871560+00:00",
-  "cup_results_last_updated": "2026-12-30T13:21:53.871560+00:00",
-  "cup_results_last_attempted": "2026-12-30T13:21:53.871560+00:00",
+  "last_updated": "2026-12-30T23:27:29.423798+00:00",
+  "cup_results_last_updated": "2026-12-30T23:27:29.423798+00:00",
+  "cup_results_last_attempted": "2026-12-30T23:27:29.423798+00:00",
   "cup_results_status": "verified_current",
   "fixture_agegroup_discovery_source": "selkent_divisions_all",
   "coverage": {
@@ -39517,12 +39517,12 @@
         },
         {
           "date": "2027-01-17",
-          "division_name": "U14X Friendly",
-          "home": "Castle Hill United FC",
-          "away": "Dulwich Village Red",
+          "division_name": "U14X Kent Girls Cup",
+          "home": "Baypoint (Non-Selkent)",
+          "away": "Crayford Arrows Girls Red",
           "provider_team_ids": [
-            "398",
-            "273"
+            "2370",
+            "1059"
           ]
         },
         {
@@ -39578,41 +39578,41 @@
         {
           "date": "2027-01-17",
           "division_name": "Under 14X C Navy",
-          "home": "Crayford Arrows Girls Red",
-          "away": "Teviot Rangers BLUE",
-          "provider_team_ids": [
-            "1059",
-            "749"
-          ]
-        },
-        {
-          "date": "2027-01-17",
-          "division_name": "Under 14X C Navy",
           "home": "Crayford Arrows Red",
-          "away": "New Ash Green JFC Pumas",
+          "away": "AFC Green Court Knights",
           "provider_team_ids": [
             "127",
-            "59"
-          ]
-        },
-        {
-          "date": "2027-01-17",
-          "division_name": "Under 14X C Navy",
-          "home": "Dartford Royals Blue",
-          "away": "Welling United Blue X",
-          "provider_team_ids": [
-            "544",
-            "901"
+            "590"
           ]
         },
         {
           "date": "2027-01-17",
           "division_name": "Under 14X C Navy",
           "home": "Erith Town Red",
-          "away": "AFC Green Court Knights",
+          "away": "Castle Hill United FC",
           "provider_team_ids": [
             "343",
-            "590"
+            "398"
+          ]
+        },
+        {
+          "date": "2027-01-17",
+          "division_name": "Under 14X C Navy",
+          "home": "New Ash Green JFC Pumas",
+          "away": "Dartford Royals Blue",
+          "provider_team_ids": [
+            "59",
+            "544"
+          ]
+        },
+        {
+          "date": "2027-01-17",
+          "division_name": "Under 14X C Navy",
+          "home": "Teviot Rangers BLUE",
+          "away": "Welling United Blue X",
+          "provider_team_ids": [
+            "749",
+            "901"
           ]
         },
         {
