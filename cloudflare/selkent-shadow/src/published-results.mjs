@@ -69,7 +69,7 @@ export async function parsePublishedResults(html, divisionId) {
         const score = row.scores[0];
         if (score !== '' && score !== '-' && score !== 'Abandoned') {
           // Verified league outcomes carry no numeric goals, as in the public parser.
-          const outcome = /^(?:W\s*-\s*L|L\s*-\s*W)$/.test(score);
+          const outcome = score === 'void' || /^(?:W\s*-\s*L|L\s*-\s*W)$/.test(score);
           const match = score.match(/^(\d{1,2})\s*-\s*(\d{1,2})$/);
           if ((!match && !outcome) || !row.teams[0] || !row.teams[1] || !panel.date) {
             throw new Error('Unsupported private result score or team');

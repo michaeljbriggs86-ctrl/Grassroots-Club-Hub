@@ -64,6 +64,19 @@ describe('private Cloudflare published results parser', () => {
     expect(results.every(row => Number.isInteger(row.homeGoals) && Number.isInteger(row.awayGoals))).toBe(true);
   });
 
+  it('omits a verified void result without losing scored matches or accepting malformed rows', async () => {
+    const mixed = html.replace('Abandoned', 'void');
+    expect(await parsePublishedResults(mixed, 4249)).toEqual(await parsePublishedResults(html, 4249));
+    for (const invalid of ['VOID', 'void awarded', 'void - 1']) {
+      await expect(parsePublishedResults(mixed.replace('void', invalid), 4249))
+        .rejects.toThrow('Unsupported private result');
+    }
+    for (const team of ['Charlie', 'Delta']) {
+      await expect(parsePublishedResults(mixed.replace(team, ''), 4249))
+        .rejects.toThrow('Unsupported private result');
+    }
+  });
+
   it('recognises only verified win-loss directions and whitespace variants as nonnumeric', async () => {
     for (const outcome of ['W - L', 'L - W', 'W-L', 'L-W', 'W  -\n L', 'L\u00a0-\tW']) {
       expect(await parsePublishedResults(officialLeagueOutcome.replace('W - L', outcome), 4250))
